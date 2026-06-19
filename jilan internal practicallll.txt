@@ -1,0 +1,197 @@
+﻿The website has various media such as audio, video, images and a map 
+
+
+Functional navigation bar
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Guide for a general user on how to use the website
+
+
+* Go to the Konoko Falls website.
+* Listen to the tranquil sound of waterfalls and birds chirping
+*  Watch the video view buttons for the main pages.
+* Select a page by clicking any of the four main button attractions, contact us or about us buttons. When hovering over the buttons, changes color and font 
+
+
+  
+
+
+
+  
+
+
+
+To go to another page, just click the button.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+I also included a direction page with Google Maps embedded of the falls location 
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Website structure
+4 HTML pages (e.g., Home, /Attractions, About us, Contact directions
+
+
+Home kf.html
+    About Us (aboutuss.html)
+     Attractions (attractions.html)
+     Directionsdirections.html
+     Contact Us (contactus.html)
+
+
+External CSS file for styling
+kf.css
+    About Us (aboutuss.css)
+     Attractions (attractions.css)
+     Contact Us (contactus.css)
+  
+
+
+
+
+
+HTML
+
+
+CSS:  Grid, Media Queries
+Multimedia:mp3, MP4 video, JPEG/PNG images
+
+
+
+
+Brief development process 
+ I researched  local places
+ Then choose konoko 
+ Collected media.
+ Then create the home page, then the next pages, contacts, attractions and about us 
+Then make the styling CSS file for them 
+I share the same CSS style sheet for about us and contact us 
+I spent some time deciding on a colour scheme and colours to use 
+
+
+ Challenges choosing the right theme and   getting on the home screen, I wanted a glow moody background colour  wanted images, and the footer was not staying down 
+
+
+on the button, right and left  images where I want them, and the home page was not responsive 
+and solutions .footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #ffffff;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 14px;
+    z-index: 15;
+    height: 2px;
+}
+
+
+.footer p {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+
+
+
+
+  
+Responsive layout grid  media queries
+
+
+
+
+
+
+Tools:
+Primary Tool: Visual Studio Code 
+Shutterstoc
+Pickabay
+Google docs
